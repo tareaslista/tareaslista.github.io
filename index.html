@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do App - Noel Andrés Morales Gomez</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2322232b'/%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23b0ffb4' stroke-width='3'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header_main">
+        <svg class="header_icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect width="24" height="24" rx="5" fill="#22232b" />
+            <path d="M6 12.5l4 4 8-9" fill="none" stroke="#b0ffb4" stroke-width="3" />
+        </svg>
+        <h1>To do App</h1>
+        <div class="header_student">
+            <span>Noel Andrés Morales Gomez</span>
+            <span>Grupo: 5-F</span>
+        </div>
+    </header>
+    <main class="main_main">
+        <div class="container">
+            <form id="form">
+                <input type="text" placeholder="Input task..." id="input" class="form_input">
+                <p id="notice" class="form_notice d-none" role="alert">Escribe una tarea antes de agregarla.</p>
+                <button type="submit" class="form_button"> <span>Agregar tarea</span></button>
+            </form>
+            <div class="tasks-list" id="tasks-list"></div>
+        </div>
+        <template id="template">
+            <div class="task_main yellow">
+                <p>Tarea #1</p>
+                <div class="task_icons-group">
+                    <button type="button" class="task_action-btn task_undo-icon d-none" aria-label="Deshacer" title="Deshacer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z" />
+                        </svg>
+                    </button>
+                    <button type="button" class="task_action-btn task_check-icon d-block" aria-label="Completar" title="Completar">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z" />
+                        </svg>
+                    </button>
+                    <button type="button" class="task_action-btn task_trash-icon" aria-label="Eliminar" title="Eliminar">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </template>
+    </main>
+    <footer class="footer_main">
+        <p>Noel Andrés Morales Gomez 5-F</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
